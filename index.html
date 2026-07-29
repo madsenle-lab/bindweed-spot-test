@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Find the Bindweed</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#activity">Skip to activity</a>
+
+  <main class="shell" id="main-content">
+    <header class="hero">
+      <p class="eyebrow">Plant identification practice</p>
+      <h1>Find the bindweed</h1>
+      <p class="lede">Two areas in this garden photo show bindweed. Select both areas, then check your answer.</p>
+    </header>
+
+    <section class="clue-card" aria-labelledby="clue-heading">
+      <div class="clue-icon" aria-hidden="true">☘</div>
+      <div>
+        <h2 id="clue-heading">What should you look for?</h2>
+        <p>Bindweed is a twining vine with arrowhead-shaped leaves. Its stems often wrap around nearby plants or supports.</p>
+      </div>
+    </section>
+
+    <section class="activity-card" id="activity" aria-labelledby="activity-heading">
+      <div class="activity-intro">
+        <div>
+          <h2 id="activity-heading">Choose two areas</h2>
+          <p id="instructions">Use the labeled buttons on the photo or the matching choices below. Your selections stay synchronized.</p>
+        </div>
+        <p class="selection-counter" id="selection-counter" aria-live="polite">0 of 2 selected</p>
+      </div>
+
+      <div class="activity-grid">
+        <div class="photo-panel">
+          <div class="photo-wrap" aria-describedby="photo-description instructions">
+            <img src="assets/bindweed-garden.jpg" alt="A person standing beside a raised garden bed with vines growing along a fence and nearby plants.">
+
+            <button class="marker marker-a" type="button" data-choice="a" aria-pressed="false" aria-label="Area A: vine climbing the fence on the left">
+              <span aria-hidden="true">A</span>
+            </button>
+            <button class="marker marker-b" type="button" data-choice="b" aria-pressed="false" aria-label="Area B: small vine near the upper-left fence rail">
+              <span aria-hidden="true">B</span>
+            </button>
+            <button class="marker marker-c" type="button" data-choice="c" aria-pressed="false" aria-label="Area C: flowering vine near the right edge of the garden bed">
+              <span aria-hidden="true">C</span>
+            </button>
+          </div>
+          <p class="sr-only" id="photo-description">Three labeled areas are available: A is a vine climbing the left fence post, B is a small vine near the upper-left fence rail, and C is a flowering vine near the right edge of the bed.</p>
+        </div>
+
+        <fieldset class="choice-panel">
+          <legend>Select the two areas that show bindweed</legend>
+
+          <label class="choice-card" for="choice-a">
+            <input id="choice-a" type="checkbox" value="a" data-choice="a">
+            <span class="choice-letter" aria-hidden="true">A</span>
+            <span class="choice-copy">
+              <strong>Vine on the left fence post</strong>
+              <span>A leafy vine wrapping around the dark vertical post.</span>
+            </span>
+          </label>
+
+          <label class="choice-card" for="choice-b">
+            <input id="choice-b" type="checkbox" value="b" data-choice="b">
+            <span class="choice-letter" aria-hidden="true">B</span>
+            <span class="choice-copy">
+              <strong>Small vine near the upper-left rail</strong>
+              <span>A second patch of leaves tucked beside the fence.</span>
+            </span>
+          </label>
+
+          <label class="choice-card" for="choice-c">
+            <input id="choice-c" type="checkbox" value="c" data-choice="c">
+            <span class="choice-letter" aria-hidden="true">C</span>
+            <span class="choice-copy">
+              <strong>Flowering vine on the right</strong>
+              <span>A vine with colorful blossoms near the garden-bed edge.</span>
+            </span>
+          </label>
+        </fieldset>
+      </div>
+
+      <div class="actions">
+        <button class="primary" id="check-answer" type="button">Check answer</button>
+        <button class="secondary" id="reset" type="button">Start over</button>
+      </div>
+
+      <div class="feedback" id="feedback" role="status" aria-live="polite" tabindex="-1" hidden></div>
+
+      <details class="answer-details" id="answer-details">
+        <summary>Need another clue?</summary>
+        <p>Look for leaves shaped somewhat like an arrowhead. Do not use the flowers alone as your guide.</p>
+      </details>
+    </section>
+
+    <section class="takeaway" aria-labelledby="takeaway-heading">
+      <h2 id="takeaway-heading">Identification takeaway</h2>
+      <p>Both <strong>A</strong> and <strong>B</strong> show bindweed. <strong>C</strong> shows sweet peas. When identifying vines, compare several features—especially leaf shape, growth habit, flowers, and where the stem is twining.</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
